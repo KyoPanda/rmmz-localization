@@ -1,10 +1,10 @@
 {
-    "name": "@kyopanda/rmmz-plugin-template",
-    "pluginName": "RMMZPluginTemplate",
+    "name": "@kyopanda/rmmz-localization",
+    "pluginName": "KyoLocalization",
     "version": "1.1.0",
     "private": false,
-    "description": "RPG Maker MZ Plugin Template",
-    "namespace": "KyoPanda.Template",
+    "description": "RPG Maker MZ Localization Plugin",
+    "namespace": "Kyo.Localization",
     "testProjectDir": "../../games/Plugins/",
     "scripts": {
         "test": "vitest run",
@@ -25,10 +25,11 @@
     },
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/KyoPanda/rmmz-plugin-template.git"
+        "url": "git+https://github.com/KyoPanda/rmmz-localization.git"
     },
     "keywords": [
-        "RMMZ"
+        "RMMZ",
+        "Localization"
     ],
     "author": "Kyo Panda",
     "license": "MIT",

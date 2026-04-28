@@ -1,11 +1,10 @@
 target: MZ
 author: Kyo Panda
-description: RPG Maker MZ Plugin Template
+description: RPG Maker MZ Localization Plugin
 help: |-
-    RPG Maker MZ Plugin Template.
+    RPG Maker MZ Localization Plugin.
 
-    This is a plugin template, it does not provide any functionality, only a
-    template for other plugins.
+    This is a localization plugin, it provides a way to localize the game.
 commands:
     - name: sayHi
       text: Say Hi!

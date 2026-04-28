@@ -2,7 +2,7 @@
     "entryPoints": ["src/main.ts"],
     "out": "docs/api",
     "readme": "none",
-    "name": "@kyopanda/rmmz-plugin-template",
+    "name": "@kyopanda/rmmz-localization",
     "excludePrivate": true,
     "excludeProtected": true,
     "excludeExternals": true,
